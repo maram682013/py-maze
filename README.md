@@ -1,4 +1,4 @@
-# 🎮 MAZE EXPLORER - Student Edition
+# 🎮 MAZE EXPLORER - maram edition
 
 > **Educational Project** - This is a "80% complete" game. The core engine is ready, but the player movement, shooting logic, and collision detection are left for **you** to build!
 
