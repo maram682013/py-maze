@@ -59,12 +59,11 @@ class Player(pygame.sprite.Sprite):
 
         # [WRITE YOUR MOVEMENT CODE HERE]
 
-
-
-        # --- Wall Collision Logic (Provided so you don't get stuck!) ---
+        if keys[pygame.K_LEFT] 
+        # ---  Wall Collision Logic (Provided so you don't get stuck!) ---
         # If the player hits a wall after moving, we push them back to their old position.
         for wall in walls:
-            if self.rect.colliderect(wall.rect):
+         if self.rect.colliderect(wall.rect):
                 self.rect.x = old_x
                 self.rect.y = old_y
 
@@ -135,18 +134,18 @@ class Bullet(pygame.sprite.Sprite):
 # ==========================================
 # W = Wall, P = Player Start, E = Enemy, G = Goal, Space = Empty
 level_map = [
-    "WWWWWWWWWWWWWWWWWWWW",
-    "WP       W         W",
-    "W        W    E    W",
-    "W   WWWWWW         W",
-    "W        W    WWWWWW",
-    "W  E               W",
-    "W        W         W",
-    "W  WWWWWWWWWWWW    W",
-    "W             E    W",
-    "W        W         W",
-    "W        W         G",
-    "WWWWWWWWWWWWWWWWWWWW",
+    "WWWWWWWWWWWWWWWWW",
+    "WP               W",
+    "W    W   E       GW",
+    "W WWW      WWW   W",
+    "W         W     W",
+    "W E              W",
+    "W     W         W",
+    "W WWWW  WWWW  WW W",
+    "W        E      W",
+    "W     W         W",
+    "W              W",
+    "WWWWWWWWWWWWWWWWW",
 ]
 
 # Sprite Groups
